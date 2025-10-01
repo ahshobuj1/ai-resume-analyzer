@@ -35,7 +35,7 @@ const FileUploader = ({setFile}: IFileUploaderProps) => {
         <div className="cursor-pointer space-y-4">
           {file ? (
             <div className="uploader-selected-file">
-              <img src="images/pdf.png" alt="pdf" className="size-10" />
+              <img src="/images/pdf.png" alt="pdf" className="size-10" />
 
               <div className="flex items-center space-x-3">
                 <div>
@@ -52,13 +52,13 @@ const FileUploader = ({setFile}: IFileUploaderProps) => {
               <button
                 onClick={(e) => setFile?.(null)}
                 className="cursor-pointer p-2">
-                <img src="icons/cross.svg" alt="icons" className="w-4 h-4" />
+                <img src="/icons/cross.svg" alt="icons" className="w-4 h-4" />
               </button>
             </div>
           ) : (
             <div>
               <div className="flex justify-center items-center mb-2 mx-auto w-16 h-16">
-                <img src="icons/info.svg" alt="icons" className="size-15" />
+                <img src="/icons/info.svg" alt="icons" className="size-15" />
               </div>
 
               <p className="text-lg text-gray-500">

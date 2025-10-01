@@ -24,7 +24,7 @@ const auth = () => {
   }, [auth.isAuthenticated, next]);
 
   return (
-    <section className="bg-[url('images/bg-auth.svg')] bg-cover min-h-screen flex justify-center items-center">
+    <section className="bg-[url('/images/bg-auth.svg')] bg-cover min-h-screen flex justify-center items-center">
       <div className="gradient-border shadow-lg space-y-5">
         <div className="text-center flex flex-col gap-2">
           <h1>Welcome</h1>

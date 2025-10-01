@@ -98,7 +98,7 @@ const upload = () => {
   };
 
   return (
-    <main className="bg-[url('images/bg-main.svg')] bg-cover">
+    <main className="bg-[url('/images/bg-main.svg')] bg-cover">
       <Navbar />
 
       <section className="main-section">
@@ -110,7 +110,7 @@ const upload = () => {
             <>
               <h2>{statusText}</h2>
               <img
-                src="images/resume-scan.gif"
+                src="/images/resume-scan.gif"
                 alt="pdf scan"
                 className="w-full -mt-20"
               />

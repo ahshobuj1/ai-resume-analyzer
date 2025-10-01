@@ -6,19 +6,24 @@ import {usePuterStore} from '~/lib/puter';
 
 const ResumeCard = ({resume}: {resume: TResume}) => {
   const {fs} = usePuterStore();
-  const {id, companyName, jobTitle, feedback} = resume;
+  const {id, companyName, jobTitle, feedback, imagePath} = resume;
   const [resumeUrl, setResumeUrl] = useState('');
+
+  console.log('[RESUME URL]', resumeUrl);
 
   useEffect(() => {
     const loadResume = async () => {
-      const blob = await fs.read(resume.imagePath);
+      const blob = await fs.read(imagePath);
+      console.log('[RESUME blob]', blob);
+
       if (!blob) return;
       const url = URL.createObjectURL(blob);
       setResumeUrl(url);
+      console.log('[RESUME URL]', resumeUrl);
     };
 
     loadResume();
-  }, [resume]);
+  }, [imagePath]);
 
   return (
     <Link
